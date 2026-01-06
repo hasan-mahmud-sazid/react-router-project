@@ -1,0 +1,43 @@
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: #1a202c; /* Dark Blue-Gray */
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container h2 {
+  color: #818cf8; /* Indigo */
+  font-size: 24px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #818cf8;
+}
+
+.contact-btn {
+  background-color: #4f46e5;
+  padding: 8px 20px;
+  border-radius: 20px;
+  color: white !important;
+  font-weight: 600;
+}
+
+.contact-btn:hover {
+  background-color: #4338ca;
+}

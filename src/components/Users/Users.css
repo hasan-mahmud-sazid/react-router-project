@@ -1,0 +1,93 @@
+/* মেইন কন্টেইনার */
+.users-container {
+  padding: 40px 20px; /* ডানে-বামে একটু কমিয়ে দেওয়া হয়েছে মোবাইলের জন্য */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* টাইটেল স্টাইল */
+.users-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  text-align: center; /* সব ডিভাইসে টাইটেল মাঝখানে থাকবে */
+}
+
+.users-subtitle {
+  font-style: italic;
+  color: #666;
+  margin-bottom: 30px;
+  text-align: center; /* সাবটাইটেলও মাঝখানে থাকবে */
+}
+
+/* গ্রিড লেআউট (রেসপনসিভ ম্যাজিক) */
+.users-grid {
+  display: grid;
+  /* এটি কার্ডগুলোকে স্ক্রিনের সাইজ অনুযায়ী সাজাবে */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* ইউজার কার্ড ডিজাইন */
+.user-card {
+  border: 2px solid #6366f1;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.user-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1a202c;
+}
+
+.user-info {
+  margin: 5px 0;
+  color: #4a5568;
+  word-wrap: break-word; /* ইমেইল বড় হলে যেন কার্ড ভেঙে না যায় */
+}
+
+/* বাটন ডিজাইন */
+.details-btn {
+  margin-top: auto; /* বাটনগুলো সবসময় কার্ডের একদম নিচে থাকবে */
+  background-color: #6366f1;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+/* --- Media Queries (অতিরিক্ত রেসপনসিভনেস) --- */
+
+/* ছোট মোবাইলের জন্য (Screen width 480px এর নিচে) */
+@media (max-width: 480px) {
+  .users-container {
+    padding: 20px 15px;
+  }
+
+  .users-title {
+    font-size: 1.5rem; /* টাইটেল একটু ছোট করা হয়েছে */
+  }
+
+  .user-card {
+    padding: 15px;
+  }
+
+  .details-btn {
+    width: 100%; /* মোবাইলে বাটন পুরো জায়গা নেবে */
+  }
+}
